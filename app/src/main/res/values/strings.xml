@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Smart Reminder App</string>
+    <string name="organize_daily_tasks">Organize your daily tasks effortlessly</string>
+    
+    <!-- Main Activity Strings -->
+    <string name="create_reminder">Create New Reminder</string>
+    <string name="reminder_title">Reminder Title</string>
+    <string name="reminder_description">Reminder Description</string>
+    <string name="reminder_time">Reminder Time (HH:MM)</string>
+    <string name="reminder_priority">Priority (High/Medium/Low)</string>
+    <string name="priority_hint">e.g. High, Medium, Low</string>
+    <string name="get_current_location">Get Current Location (GPS)</string>
+    <string name="get_location_short">Get GPS</string>
+    <string name="gps_location">GPS Location</string>
+    <string name="location_not_set">📍 Location: Not set</string>
+    <string name="add_reminder">Add Reminder</string>
+    <string name="refresh_reminders">Refresh Reminders List</string>
+    <string name="your_reminders">Your Reminders</string>
+    <string name="no_reminders">No reminders yet. Create one!</string>
+    <string name="optional">Optional</string>
+    
+    <!-- Messages -->
+    <string name="please_fill_fields">Please fill in title and description</string>
+    <string name="reminder_added">Reminder added successfully!</string>
+    <string name="location_error">Could not get location. Try turning on GPS.</string>
+    <string name="permission_denied">Permission denied</string>
+    
+    <!-- Reminder Item -->
+    <string name="time_label">Time:</string>
+    <string name="location_label">Location:</string>
+    <string name="priority_label">Priority</string>
+    <string name="description_label">Description:</string>
+</resources>
